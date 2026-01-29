@@ -8,14 +8,15 @@
 - 2 1/4 cups flour
 - 1 tsp baking soda
 - 1/2 tsp salt
-- 2 cups chocolate chips
+- 3 cups chocolate chips
 ## Instructions
 1. Preheat oven to 175°C.
 2. Mix butter and sugars.
 3. Add eggs and vanilla.
 4. Add dry ingredients.
 5. Add chocolate chips.
-6. Bake 10–12 minutes.
+6. Bake 12-14 minutes.
 
 source: https://www.allrecipes.com/recipe/10813/best-chocolate-chip-cookies/
+
 
